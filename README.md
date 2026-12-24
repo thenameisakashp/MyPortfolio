@@ -86,7 +86,6 @@ cd "Akash's - portfolio"
 npm install
 npm run dev
 ```
-
 Open the local URL printed by Vite (typically `http://localhost:5173`).
 
 ### Production Build
@@ -95,7 +94,6 @@ Open the local URL printed by Vite (typically `http://localhost:5173`).
 npm run build
 npm run preview
 ```
-
 ## Customization
 
 - Update personal details, links, skills, projects, timeline entries, and education info in [`src/data/portfolioData.js`](src/data/portfolioData.js).
