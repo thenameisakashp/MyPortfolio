@@ -1,4 +1,4 @@
-# P AKASH — Personal Portfolio
+# P AKASH'S — Personal Portfolio
 
 A dark, cinematic, interactive personal portfolio website for **P AKASH** — Software Developer, Python Developer, and Computer Science & Engineering student at Government Engineering College, Hassan (Visvesvaraya Technological University, expected graduation 2028).
 
